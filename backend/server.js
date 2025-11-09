@@ -11,6 +11,7 @@ import studySessionRoutes from './routes/studySessionRoutes.js';
 import activityRoutes from './routes/activityRoutes.js';
 import doppelgangerRoutes from './routes/doppelgangerRoutes.js';
 import chatRoutes from './routes/chatRoutes.js';
+import mlRoutes from './routes/mlRoutes.js';
 
 // Load environment variables
 dotenv.config();
@@ -39,6 +40,7 @@ app.use('/api/study-sessions', studySessionRoutes);
 app.use('/api/activities', activityRoutes);
 app.use('/api/doppelganger', doppelgangerRoutes);
 app.use('/api/chat', chatRoutes);
+app.use('/api/ml', mlRoutes);
 
 // Error handling middleware
 app.use((err, req, res, next) => {
